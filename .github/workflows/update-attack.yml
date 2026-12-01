@@ -43,7 +43,7 @@ jobs:
       # Pull requests opened with the default GITHUB_TOKEN do not trigger other
       # workflows, so CI will not run on them automatically. Close and reopen
       # the PR, or push to it, to start CI.
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
           branch: chore/attack-data
           delete-branch: true
